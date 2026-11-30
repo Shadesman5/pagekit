@@ -9,7 +9,7 @@
 
 # --- base: the Apache/PHP runtime both targets are built on ------------------
 
-FROM php:8.5-apache AS base
+FROM php:8.6-apache AS base
 
 # System packages: Composer's own needs plus the build dependencies of the PHP
 # extensions compiled below. Nothing else: every entry has a consumer.
